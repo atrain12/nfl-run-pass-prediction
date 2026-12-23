@@ -300,11 +300,11 @@ nfl-run-pass-predictor/
 
 The application was tested with Python 3.12.16 on macOS.
 
-1. Clone or download this repository. If cloning, copy the HTTPS URL from the GitHub **Code** menu and substitute it for `https://github.com/atrain12/nfl-playcall-predictor.git`.
+1. Clone or download this repository. If cloning, copy the HTTPS URL from the GitHub **Code** menu and substitute it for `https://github.com/atrain12/nfl-run-pass-prediction.git`.
 
    ```bash
-   git clone https://github.com/atrain12/nfl-playcall-predictor.git
-   cd nfl-playcall-predictor
+   git clone https://github.com/atrain12/nfl-run-pass-prediction.git
+   cd nfl-run-pass-prediction
    ```
 
 2. Create and activate a virtual environment.
