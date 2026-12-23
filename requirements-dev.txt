@@ -1,0 +1,5 @@
+-r requirements.txt
+nflreadpy==0.1.5
+torch==2.16.0
+pytest==9.2.0
+ipykernel==7.4.0

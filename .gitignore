@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+*.log
+
+# Model backups
+models/*uncompressed*
+models/*compressed*
+models/*backup*
+
+# Ignore unapproved datasets
+data/*.parquet
+data/*.csv
+/*.parquet
+
+# Approved project datasets
+!data/nfl_pbp_2023_2025_reduced.parquet
+!data/nfl_pbp_2026_cutoff_2026-12-21.parquet
+!data/historical_replay_2026.parquet
+!data/historical_team_stats.csv
+!data/team_data.csv
